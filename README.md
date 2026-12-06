@@ -11,6 +11,12 @@ The line: **humans earn more** — because when the agent's perfect invoice turn
 ## Run it
 
 ```sh
+python3 main.py
+```
+
+or with Node:
+
+```sh
 node entry.js
 ```
 
